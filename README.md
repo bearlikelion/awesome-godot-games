@@ -35,6 +35,7 @@ A curated list of useful open-source Godot 4+ games in alphabetical order.
 ### Platformer
 - [2D Platformer Game](https://github.com/gdquest-demos/godot-3-beginner-2d-platformer) — A 2D platformer game made by GDQuest. ![GitHub Repo stars](https://img.shields.io/github/stars/gdquest-demos/godot-3-beginner-2d-platformer)
 - [3D Platformer Kit](https://github.com/KenneyNL/Starter-Kit-3D-Platformer) — A 3D platformer starter kit. ![GitHub Repo stars](https://img.shields.io/github/stars/KenneyNL/Starter-Kit-3D-Platformer)
+- [GameDemo](https://github.com/chickensoft-games/GameDemo) — A fully tested, third-person 3D game built with Godot and C#. Now with saving and loading, including full game state preservation! ![GitHub Repo stars](https://img.shields.io/github/stars/chickensoft-games/GameDemo)
 
 ### Puzzle
 - [Sum Zero](https://github.com/StampedeStudios/sum-zero) — A 2D puzzle game built for mobile. ![GitHub Repo stars](https://img.shields.io/github/stars/StampedeStudios/sum-zero)
@@ -53,10 +54,12 @@ A curated list of useful open-source Godot 4+ games in alphabetical order.
 - [Open RPG](https://github.com/gdquest-demos/godot-open-rpg) — A 2D classical turn-based RPG. ![GitHub Repo stars](https://img.shields.io/github/stars/gdquest-demos/godot-open-rpg)
 - [Top-Down Shooter Template](https://github.com/nezvers/Godot-GameTemplate) — A top-down shooter template. ![GitHub Repo stars](https://img.shields.io/github/stars/nezvers/Godot-GameTemplate)
 - [BoomerShooter Template](https://github.com/bearlikelion/BoomerShooter) - A singleplayer first person template with a state machine, enemy spawning, and save system ![GitHub Repo stars](https://img.shields.io/github/stars/bearlikelion/BoomerShooter)
+- [FPS Kit](https://github.com/KenneyNL/Starter-Kit-FPS) — A basic template for a first person shooter. ![GitHub Repo stars](https://img.shields.io/github/stars/KenneyNL/Starter-Kit-FPS)
 
 ### Strategy
 - [Open RTS](https://github.com/lampe-games/godot-open-rts) — A 3D open Source RTS game. ![GitHub Repo stars](https://img.shields.io/github/stars/lampe-games/godot-open-rts)
 - [Shootcaller](https://github.com/lampe-games/godot-open-rts) — A 2D top-down 1v1 MOBA with autonomous units. ![GitHub Repo stars](https://img.shields.io/github/stars/spicylobstergames/shotcaller-godot)
+- [City Builder Kit](https://github.com/KenneyNL/Starter-Kit-City-Builder) — A basic template for a 3D city builder. ![GitHub Repo stars](https://img.shields.io/github/stars/KenneyNL/Starter-Kit-City-Builder)
 
 ### Tower Defense
 - [Outpost Assault](https://github.com/quiver-dev/tower-defense-godot4) — A 2D tile-based game template for Godot 4. ![GitHub Repo stars](https://img.shields.io/github/stars/quiver-dev/tower-defense-godot4)
